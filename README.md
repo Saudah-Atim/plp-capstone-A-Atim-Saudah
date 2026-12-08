@@ -20,7 +20,6 @@ This project analyses the Online Retail II dataset to identify revenue trends, h
 - Python
 - Google Colab
 - Pandas
-- NumPy
 - Matplotlib
 - Seaborn
 - SQLite
