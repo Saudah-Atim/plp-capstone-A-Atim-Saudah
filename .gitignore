@@ -1,0 +1,14 @@
+
+# Database files
+*.db
+
+# Raw dataset
+online_retail_II.xlsx
+online_retail_II (1).xlsx
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Notebook checkpoints
+.ipynb_checkpoints/
